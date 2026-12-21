@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/graphical_abstract.jpg" alt="ESCOBio graphical abstract" width="100%"></p>
+<p align="center"><img src="assets/graph_abstract_updated.webp" alt="ESCOBio graphical abstract" width="100%"></p>
 
 <h1 align="center">ESCOBio</h1>
 
