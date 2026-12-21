@@ -18,7 +18,7 @@ It finds the skills that are demanded but not visible in the workforce, and an a
 them as new advertisements arrive.
 
 > **Data.** The job advertisements and profiles of the study are confidential and are **not** included. The code
-> runs on any data with the same structure; see [`data/README.md`](data/README.md).
+> runs on any data with the same structure; see [Input data](#input-data) below.
 
 ## How it works
 
@@ -44,7 +44,6 @@ ESCObio/
 │   ├── 2_encoders/               ESCO pairs, encoder benchmark, fine-tuning          (RQ1)
 │   ├── 3_skill_graph/            skill graph, choice of tau, gaps, themes            (RQ2)
 │   └── 4_agent/                  the agent, drift evaluation, synthetic postings     (RQ3)
-├── data/README.md                the data folder and the expected input format
 ├── requirements.txt
 ├── pyproject.toml
 └── LICENSE
@@ -63,9 +62,19 @@ pip install -r requirements.txt
 pip install -e .                                        # makes src/escobio importable by the scripts
 ```
 
-Then download the ESCO v1.2.1 CSV files into `data/esco/` and place your analysis set in `data/work/analysis_set/`:
-one file of job advertisements and one of professional profiles, already deduplicated and limited to healthcare
-(format in [`data/README.md`](data/README.md)).
+### Input data
+
+Download the ESCO v1.2.1 CSV files (`skills_en.csv`, `occupationSkillRelations_en.csv`,
+`broaderRelationsSkillPillar_en.csv`) from the [ESCO portal](https://esco.ec.europa.eu/en/use-esco/download) into
+`data/esco/`, and put your own data in `data/work/analysis_set/` as two JSON Lines files, one record per line:
+
+| File | Required fields |
+|---|---|
+| `demand_analysis.jsonl` (job advertisements) | `key`, `source`, `country`, `date`, `temporal_ok`, `occupation_blocks`, `title`, `description`, `skills` |
+| `profiles_analysis.jsonl` (professional profiles) | `key`, `country`, `occupation_blocks`, `occupation`, `content`, `skills` |
+
+`skills` are ESCO skill URIs, `occupation_blocks` ESCO occupation URIs, and `country` an ISO code (DE, FR, SE, NL,
+ES, GR). To keep the data elsewhere, set the environment variable `ESCOBIO_DATA` to that folder.
 
 ## Running the pipeline
 
