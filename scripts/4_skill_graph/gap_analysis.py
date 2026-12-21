@@ -37,6 +37,7 @@ ap.add_argument("--reviewed", default=None, help="gap_ranking.csv with an added 
 a = ap.parse_args()
 d = Path(a.dir)
 out = Path(a.out_dir) if a.out_dir else d
+out.mkdir(parents=True, exist_ok=True)
 
 ms = pd.read_csv(d / "mismatch_scores.csv")
 ms["status"] = np.where(ms.best_cosine >= 0.9999, "covered", np.where(ms.best_cosine >= a.tau, "similar", "gap"))
