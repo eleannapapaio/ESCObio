@@ -1,0 +1,26 @@
+# data are confidential and never committed: only the description of the folder is kept
+data/*
+!data/README.md
+
+# models and outputs
+*.safetensors
+*.bin
+*.pt
+checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# secrets
+.env

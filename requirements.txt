@@ -1,0 +1,13 @@
+# Python >= 3.10
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+torch>=2.1
+sentence-transformers>=3.0
+datasets>=2.18            # fine-tuning (finetune_encoder.py)
+esco-skill-extractor>=0.1.18   # ESCOX
+river>=0.21               # ADWIN (drift_eval.py)
+ijson>=3.2                # streaming the large JSON exports (build_analysis_set.py, balance_profiles.py)
+requests>=2.31            # collect_profiles.py only

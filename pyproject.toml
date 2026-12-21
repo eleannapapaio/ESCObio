@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "escobio"
+version = "1.0.0"
+description = "Skill gap analysis and real-time monitoring of skill demand in the healthcare workforce"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Eleanna Papaioannou"},
+  {name = "Dimitrios Christos Kavargyris"},
+  {name = "Lefteris Angelis"},
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
