@@ -22,7 +22,7 @@ them as new advertisements arrive.
 
 ## How it works
 
-<p align="center"><img src="assets/pipeline.png" alt="The ESCOBio pipeline" width="100%"></p>
+<p align="center"><img src="assets/ESCOBio-pipeline (2).png" alt="The ESCOBio pipeline" width="100%"></p>
 
 The pipeline answers the three research questions of the paper:
 
