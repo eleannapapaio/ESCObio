@@ -17,8 +17,8 @@ report in their profiles, at the level of individual skills of the EU's [ESCO](h
 It finds the skills that are demanded but not visible in the workforce, and an agent then follows the demand for
 them as new advertisements arrive.
 
-> **Data.** The job advertisements and profiles of the study are confidential and are **not** included. The code
-> runs on any data with the same structure; see [Input data](#input-data) below.
+> **Data.** The job advertisements and profiles of the study were collected through the
+> [SKILLAB](https://skillab-project.eu) project. They are confidential and are **not** included in this repository.
 
 ## How it works
 
@@ -184,6 +184,11 @@ profiles, 26 a closely related one, and 218 none. A manual review confirmed 165 
 **Agent.** At the same alert rate as standard change detectors, the rule detects 54.6% of threefold increases across
 all skills (89.7% for frequently mentioned skills). With live skill extraction, the agent handles six to eight
 advertisements per second.
+
+## Acknowledgements
+
+This work was carried out within the SKILLAB project, funded by the European Union's Horizon Europe programme
+under grant agreement No 101132663. 
 
 ## Licence
 
