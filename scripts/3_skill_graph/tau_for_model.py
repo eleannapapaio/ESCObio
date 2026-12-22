@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 # ESCOBio -- precision against tau for one encoder.
-# Paper section: 3.4, 4.2.  Part of step 4 of the pipeline (see README.md).
+# Paper section: 3.4, 4.2.  Part of step 3 of the pipeline (see README.md).
 r"""
 tau_for_model.py -- threshold tau for ONE encoder, from the judged pairs (equivalence target).
 
@@ -10,7 +10,7 @@ for a grid of tau the precision of "cosine >= tau" among the judged pairs, and t
 Also prints, for the whole annotation: how many of the demand skills have NO correct counterpart among the proposals of any method
 (this is the estimate of how many unmatched demand skills are real gaps).
 
-Run:  python scripts/4_skill_graph/tau_for_model.py --model data/work/models/minilm_ft_syn_s13
+Run:  python scripts/3_skill_graph/tau_for_model.py --model data/work/models/minilm_ft_syn_s13
 Reads graph_results_occ/annotation_sheet.csv (judgement filled) and annotation_key.csv; writes graph_results_occ/tau_<name>.csv
 """
 import argparse

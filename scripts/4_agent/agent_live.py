@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # ESCOBio -- the agent on a stream, with live ESCOX extraction and timing.
-# Paper section: 4.3.  Part of step 5 of the pipeline (see README.md).
+# Paper section: 4.3.  Part of step 4 of the pipeline (see README.md).
 """The agent with live skill extraction, skills it has not seen, gap status and a saved state.
 
 For every new posting (text): ESCOX extracts the ESCO skills -> DriftAgent (sliding window of 500, rule
@@ -12,7 +12,7 @@ or cosine >= 0.75 with the encoder). The state can be saved and the run continue
 Baseline shares come from the skills already stored for the baseline period; the test postings go through ESCOX.
 
 Usage (from the repository root; drift_eval.py and drift_agent.py must stay in the same folder):
-    python scripts/5_agent/agent_live.py --jsonl <file with the posting text and the stored skills>
+    python scripts/4_agent/agent_live.py --jsonl <file with the posting text and the stored skills>
         --vocab data/work/skills_vocabulary_demand.csv --supply-vocab data/work/skills_vocabulary_supply.csv
         --mismatch data/work/graph_results_occ/mismatch_scores.csv --esco-skills <ESCO skills_en.csv>
         --encoder data/work/models/minilm_ft_syn_s13 --out data/work/graph_results_occ/agent_live --limit 1500 --state
@@ -71,7 +71,7 @@ def main():
                          "(so that baseline and new postings come from the same extraction)")
     ap.add_argument("--trace", default="",
                     help="comma-separated labels (or ids) of skills whose window count is written to trace_<skip>.csv, "
-                         "for the figure made by plot_agent.py")
+                         "for a figure")
     ap.add_argument("--stub", action="store_true")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)

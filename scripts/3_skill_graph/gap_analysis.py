@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 # ESCOBio -- rank the gaps, apply the manual review.
-# Paper section: 3.5, 4.2, Table 5.  Part of step 4 of the pipeline (see README.md).
+# Paper section: 3.5, 4.2, Table 5.  Part of step 3 of the pipeline (see README.md).
 r"""
 gap_analysis.py -- which demanded skills have no counterpart on the supply side, and how large is the demand behind them.
 
@@ -16,7 +16,7 @@ Writes into --out-dir:
 Prints the summary and the top list.
 
 Run (from the repository root):
-    python scripts/4_skill_graph/gap_analysis.py --dir data/work/graph_results_occ --n-ads 188427 --tau 0.75
+    python scripts/3_skill_graph/gap_analysis.py --dir data/work/graph_results_occ --n-ads 188427 --tau 0.75
 --n-ads is the number of job advertisements (denominator of the shares).
 """
 import argparse

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # ESCOBio -- synthetic postings with a known increase and a new skill.
-# Paper section: 4.3.  Part of step 5 of the pipeline (see README.md).
+# Paper section: 4.3.  Part of step 4 of the pipeline (see README.md).
 """Synthetic job postings for testing the agent end to end (agent_live.py).
 
 Each posting is a short English text built from a role, a few generic sentences and a list of skills taken from the
@@ -14,10 +14,10 @@ baseline 2024-08..2024-12, test 2025-01..2025-03 (change with --unit-country/--u
 drift_eval.py). They are synthetic: nothing about them says anything about real demand.
 
 Usage (from the repository root):
-    python scripts/5_agent/make_synthetic_postings.py --vocab data/work/skills_vocabulary_demand.csv
+    python scripts/4_agent/make_synthetic_postings.py --vocab data/work/skills_vocabulary_demand.csv
         --mismatch data/work/graph_results_occ/mismatch_scores.csv --out data/work/graph_results_occ/synthetic
 Then:
-    python scripts/5_agent/agent_live.py --jsonl data/work/graph_results_occ/synthetic/synthetic_postings.jsonl --vocab data/work/skills_vocabulary_demand.csv
+    python scripts/4_agent/agent_live.py --jsonl data/work/graph_results_occ/synthetic/synthetic_postings.jsonl --vocab data/work/skills_vocabulary_demand.csv
         --mismatch data/work/graph_results_occ/mismatch_scores.csv --out data/work/graph_results_occ/synthetic/live --limit 0
 """
 import argparse

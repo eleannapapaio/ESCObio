@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 # ESCOBio -- run ESCOX once and keep the score of every skill.
-# Paper section: 3.2.  Part of step 2 of the pipeline (see README.md).
+# Paper section: 3.2.  Part of step 1 of the pipeline (see README.md).
 """
 extract_with_scores.py -- run the ESCO skill extractor ONCE and keep the similarity SCORE of every skill it finds
 (down to --floor, default 0.40). Any threshold >= floor (0.5, 0.6, 0.7 ...) can then be applied later WITHOUT
@@ -16,11 +16,11 @@ a skill is kept if score > threshold). For a skill found in several pieces of on
 * Speed is the same as 07 (about 7 ads/s on your CPU, so ~7 h for all ads; profiles ~10 min).
 
 Run (profiles first, then ads):
-  python scripts/2_skill_extraction/extract_with_scores.py --kind profiles
-  python scripts/2_skill_extraction/extract_with_scores.py --kind ads
+  python scripts/1_skill_extraction/extract_with_scores.py --kind profiles
+  python scripts/1_skill_extraction/extract_with_scores.py --kind ads
 Sample (recommended, ~19,000 ads, ~45 min):
-  python scripts/2_skill_extraction/extract_with_scores.py --kind ads --sample-cap 1500
-Speed test:  python scripts/2_skill_extraction/extract_with_scores.py --kind ads --limit 300
+  python scripts/1_skill_extraction/extract_with_scores.py --kind ads --sample-cap 1500
+Speed test:  python scripts/1_skill_extraction/extract_with_scores.py --kind ads --limit 300
 """
 import argparse, json, re, sys, time
 from pathlib import Path

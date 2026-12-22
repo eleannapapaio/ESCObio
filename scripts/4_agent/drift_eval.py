@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # ESCOBio -- injected increases; rule vs CUSUM, Kleinberg, count test, ADWIN.
-# Paper section: 3.6, 4.3, Table 6.  Part of step 5 of the pipeline (see README.md).
+# Paper section: 3.6, 4.3, Table 6.  Part of step 4 of the pipeline (see README.md).
 """Drift detection evaluation with synthetic increases injected into real advertisements.
 
 Protocol (frozen before running):
@@ -19,7 +19,7 @@ Protocol (frozen before running):
 
 Usage (from the repository root):
     pip install river            (for ADWIN; skipped if missing)
-    python scripts/5_agent/drift_eval.py --jsonl data/work/analysis_set/demand_analysis.jsonl
+    python scripts/4_agent/drift_eval.py --jsonl data/work/analysis_set/demand_analysis.jsonl
         --vocab data/work/skills_vocabulary_demand.csv --out data/work/graph_results_occ/drift_v3 --sensitivity
 """
 import argparse

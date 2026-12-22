@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 # ESCOBio -- benchmark of the encoders (hit@k, MRR, AP).
-# Paper section: 3.3, 4.1.  Part of step 3 of the pipeline (see README.md).
+# Paper section: 3.3, 4.1.  Part of step 2 of the pipeline (see README.md).
 r"""
 evaluate_baselines.py -- compare embedding models on the ESCO ground truth built by build_esco_pairs.py.
 
@@ -17,9 +17,9 @@ Models (--models name=huggingface_id, add :cls for CLS pooling, default is mean 
 lexical baseline (no neural model). A model that cannot be downloaded is skipped with a message.
 Fine-tuned models are added with --models mymodel=data/work/models/<saved model>.
 
-Run:   python scripts/3_encoders/evaluate_baselines.py                    (test split, all default models)
-       python scripts/3_encoders/evaluate_baselines.py --split dev --models bm25 minilm=sentence-transformers/all-MiniLM-L6-v2
-       python scripts/3_encoders/evaluate_baselines.py --max-queries 3000   (faster, random subset of queries)
+Run:   python scripts/2_encoders/evaluate_baselines.py                    (test split, all default models)
+       python scripts/2_encoders/evaluate_baselines.py --split dev --models bm25 minilm=sentence-transformers/all-MiniLM-L6-v2
+       python scripts/2_encoders/evaluate_baselines.py --max-queries 3000   (faster, random subset of queries)
 """
 import argparse, csv, math, random, re, time
 from collections import Counter, defaultdict

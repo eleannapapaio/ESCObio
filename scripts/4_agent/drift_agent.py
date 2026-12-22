@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # ESCOBio -- the agent: sliding window, alert rule, status, saved state.
-# Paper section: 3.6.  Part of step 5 of the pipeline (see README.md).
+# Paper section: 3.6.  Part of step 4 of the pipeline (see README.md).
 """The drift agent: sliding window of the last N postings, drift rule, skills it has not seen before, gap status,
 and a state that can be saved and loaded.
 

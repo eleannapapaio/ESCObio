@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 # ESCOBio -- precision of each method on the judged pairs.
-# Paper section: 3.4, Table 3.  Part of step 4 of the pipeline (see README.md).
+# Paper section: 3.4, Table 3.  Part of step 3 of the pipeline (see README.md).
 r"""
 analyze_annotation.py -- results of the annotated comparison and the threshold tau.
 
@@ -12,7 +12,7 @@ Output (graph_results_occ): annotation_methods.csv, annotation_tau.csv, and a pr
   * per method: pairs proposed, precision (share judged 1) and the share of demand skills with at least one correct pair (coverage)
   * tau: for the full model, precision of the judged pairs with cosine >= tau, for a grid of tau, and the lowest tau whose precision
     is at least --target (default 0.85)
-Run:  python scripts/4_skill_graph/analyze_annotation.py
+Run:  python scripts/3_skill_graph/analyze_annotation.py
 """
 import argparse
 from pathlib import Path

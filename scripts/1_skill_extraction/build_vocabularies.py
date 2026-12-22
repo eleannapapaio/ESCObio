@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 # ESCOBio -- demand and supply skill vocabularies (501 / 401 skills).
-# Paper section: 3.2, 3.4.  Part of step 2 of the pipeline (see README.md).
+# Paper section: 3.2, 3.4.  Part of step 1 of the pipeline (see README.md).
 r"""
 build_vocabularies.py -- the numbers for Step 2 of the paper, from the FINAL extraction (ads and profiles at the same threshold):
   * X: advertisements / profiles with at least one skill (also per country)
@@ -25,7 +25,7 @@ Definitions (all reproducible, no manual step):
   Default order = coverage first, then cleaning (as in the text). --clean-first reverses it.
 
 Run (from the repository root; no arguments needed, the default paths are set):
-  python scripts/2_skill_extraction/build_vocabularies.py
+  python scripts/1_skill_extraction/build_vocabularies.py
 """
 import argparse, csv, importlib.util, json
 from collections import Counter, defaultdict

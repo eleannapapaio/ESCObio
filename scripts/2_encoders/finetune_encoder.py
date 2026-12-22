@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 # ESCOBio -- contrastive fine-tuning of MiniLM on ESCO.
-# Paper section: 3.3, 4.1.  Part of step 3 of the pipeline (see README.md).
+# Paper section: 3.3, 4.1.  Part of step 2 of the pipeline (see README.md).
 r"""
 finetune_encoder.py -- contrastive fine-tuning of an encoder on the ESCO training pairs (Step 3).
 
@@ -12,14 +12,14 @@ Loss: MultipleNegativesRankingLoss (contrastive; the other examples of the batch
 same text twice (NO_DUPLICATES), so a true match is not used as a negative.
 
 The saved model can be tested with the SAME evaluation as the baselines:
-  python scripts/3_encoders/evaluate_baselines.py --split dev  --models mine=data/work/models/<saved model> --tag _mine_dev
-  python scripts/3_encoders/evaluate_baselines.py --split test --models mine=data/work/models/<saved model> --tag _mine_test
+  python scripts/2_encoders/evaluate_baselines.py --split dev  --models mine=data/work/models/<saved model> --tag _mine_dev
+  python scripts/2_encoders/evaluate_baselines.py --split test --models mine=data/work/models/<saved model> --tag _mine_test
 
 Examples
-  python scripts/3_encoders/finetune_encoder.py --max-triplets 2000 --epochs 1                      # quick test (minutes)
-  python scripts/3_encoders/finetune_encoder.py --name biobert_ft --epochs 3                         # BioBERT, as in the paper
-  python scripts/3_encoders/finetune_encoder.py --base sentence-transformers/all-MiniLM-L6-v2 --name minilm_ft --epochs 3
-  python scripts/3_encoders/finetune_encoder.py --name biobert_ft_s2 --seed 2                        # repeat with other seeds (mean +- sd)
+  python scripts/2_encoders/finetune_encoder.py --max-triplets 2000 --epochs 1                      # quick test (minutes)
+  python scripts/2_encoders/finetune_encoder.py --name biobert_ft --epochs 3                         # BioBERT, as in the paper
+  python scripts/2_encoders/finetune_encoder.py --base sentence-transformers/all-MiniLM-L6-v2 --name minilm_ft --epochs 3
+  python scripts/2_encoders/finetune_encoder.py --name biobert_ft_s2 --seed 2                        # repeat with other seeds (mean +- sd)
 """
 import argparse, os, random, time
 from pathlib import Path

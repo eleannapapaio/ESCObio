@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # ESCOBio -- themes (k-means) and the skill map.
-# Paper section: 3.5, 4.2, Fig. 3, Table 4.  Part of step 4 of the pipeline (see README.md).
+# Paper section: 3.5, 4.2, Fig. 3, Table 4.  Part of step 3 of the pipeline (see README.md).
 r"""
 skill_map.py -- a semantic map of all demand skills of the graph, grouped into themes.
 
@@ -16,9 +16,9 @@ skill_map.py -- a semantic map of all demand skills of the graph, grouped into t
 Outputs (in --out-dir): fig_skill_map.(png|pdf), theme_table.csv / theme_table.tex, skill_map_points.csv
 
 Run from the repository root:
-  python scripts/4_skill_graph/skill_map.py --dir data/work/graph_results_occ --cluster-encoder data/work/models/minilm_ft_s13 --gap-review data/work/graph_results_occ/gap_ranking_reviewed.csv
+  python scripts/3_skill_graph/skill_map.py --dir data/work/graph_results_occ --cluster-encoder data/work/models/minilm_ft_s13 --gap-review data/work/graph_results_occ/gap_ranking_reviewed.csv
 Look at the printed themes, choose k and name them:
-  python scripts/4_skill_graph/skill_map.py ... --k 3 --names "clinical knowledge;patient care tasks;organisational and transversal skills"   (the paper)
+  python scripts/3_skill_graph/skill_map.py ... --k 3 --names "clinical knowledge;patient care tasks;organisational and transversal skills"   (the paper)
 """
 import argparse
 import textwrap

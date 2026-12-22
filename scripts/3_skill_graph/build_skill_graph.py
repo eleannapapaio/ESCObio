@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 # ESCOBio -- demand-supply skill graph and the annotation sheet for tau.
-# Paper section: 3.4.  Part of step 4 of the pipeline (see README.md).
+# Paper section: 3.4.  Part of step 3 of the pipeline (see README.md).
 r"""
 build_skill_graph.py -- bipartite demand-supply skill graph (Step 4) and the material to validate it.
 
@@ -25,7 +25,7 @@ Models:
   --model-raw   default sentence-transformers/all-MiniLM-L6-v2
 
 Run (from the repository root):
-  python scripts/4_skill_graph/build_skill_graph.py --demand data/work/skills_vocabulary_demand.csv
+  python scripts/3_skill_graph/build_skill_graph.py --demand data/work/skills_vocabulary_demand.csv
          --supply data/work/skills_vocabulary_supply.csv --model-full data/work/models/minilm_ft_s13
          --model-syn data/work/models/minilm_ft_syn_s13 --graph-model syn --out-dir data/work/graph_results_occ
 Writes into data/work/graph_results_occ: tau_selection.csv, graph_grid.csv, graph_edges.csv, mismatch_scores.csv,

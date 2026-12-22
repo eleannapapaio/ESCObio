@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 # ESCOBio -- apply a threshold (0.6) to the stored scores.
-# Paper section: 3.2.  Part of step 2 of the pipeline (see README.md).
+# Paper section: 3.2.  Part of step 1 of the pipeline (see README.md).
 r"""
 apply_threshold.py -- build analysis files at ANY threshold >= the floor of script 09, without running the model.
 
 Takes the original analysis files (profiles_analysis.jsonl; for ads demand_analysis_t0.50.jsonl, which has the same line order as the score files and no text) and replaces `skills`
 by the skills whose stored score is > threshold.
 
-  python scripts/2_skill_extraction/apply_threshold.py --threshold 0.6
+  python scripts/1_skill_extraction/apply_threshold.py --threshold 0.6
   -> demand_sample_t0.60.jsonl (the sampled ads) and profiles_analysis_t0.60.jsonl in the same folder
 
 Then the quality check for that threshold:
-  python scripts/2_skill_extraction/escox_quality.py --demand .../demand_sample_t0.60.jsonl --profiles .../profiles_analysis_t0.60.jsonl --out-dir .../escox_quality_t060
+  python scripts/1_skill_extraction/escox_quality.py --demand .../demand_sample_t0.60.jsonl --profiles .../profiles_analysis_t0.60.jsonl --out-dir .../escox_quality_t060
 """
 import argparse, json
 from pathlib import Path

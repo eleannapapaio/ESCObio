@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 # ESCOBio -- synonym and relatedness pairs from ESCO, split by skill.
-# Paper section: 3.3.  Part of step 3 of the pipeline (see README.md).
+# Paper section: 3.3.  Part of step 2 of the pipeline (see README.md).
 r"""
 build_esco_pairs.py -- ground truth for the embedding experiments (Step 3), built from ESCO itself, NOT from ESCOX.
 
@@ -22,7 +22,7 @@ Writes into --out-dir (default: data/work/esco_pairs):
   retrieval_{split}.csv          query (alt label), gold_id, gold_label ; candidate pool = esco_skills_split.csv rows of that split
   esco_pairs_report.md           sizes
 
-Run:  python scripts/3_encoders/build_esco_pairs.py
+Run:  python scripts/2_encoders/build_esco_pairs.py
 """
 import argparse, csv, random
 from collections import defaultdict
