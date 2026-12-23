@@ -10,15 +10,14 @@
   <img src="https://img.shields.io/badge/ESCO-v1.2.1-2fbf9a.svg" alt="ESCO v1.2.1">
 </p>
 
-This repository contains the code of **ESCOBio**, the framework described in the paper *ESCOBio: An AI agent for
-skill gap analysis and real-time monitoring of skill demand in the healthcare workforce* (currently under review).
+This repository contains the code of **ESCOBio**.
 ESCOBio compares the skills that employers ask for in online job advertisements with the skills that professionals
 report in their profiles, at the level of individual skills of the EU's [ESCO](https://esco.ec.europa.eu) taxonomy.
 It finds the skills that are demanded but not visible in the workforce, and an agent then follows the demand for
 them as new advertisements arrive.
 
 > **Data.** The job advertisements and profiles of the study were collected through the
-> [SKILLAB](https://skillab-project.eu) project. They are confidential and are **not** included in this repository.
+> [SKILLAB](https://skillab-project.eu) project and can be available upon request.
 
 ## How it works
 
